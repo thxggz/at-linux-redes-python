@@ -143,8 +143,8 @@ Fiz dois testes.
 Teste 1, cliente e servidor na mesma máquina (interface `lo`, MTU 65536):
 
 ```
-1/3 SYN      127.0.0.1:33698 -> 127.0.0.1:9000  Seq: 3929446998  Ack: 0           MSS anunciado: 65495
-2/3 SYN-ACK  127.0.0.1:9000 -> 127.0.0.1:33698  Seq: 1198069223  Ack: 3929446999  MSS anunciado: 65495
+1/3 SYN      127.0.0.1:33698 -> 127.0.0.1:9000  Seq: 3929446998  Ack: 0           MSS: 65495
+2/3 SYN-ACK  127.0.0.1:9000 -> 127.0.0.1:33698  Seq: 1198069223  Ack: 3929446999  MSS: 65495
 3/3 ACK      127.0.0.1:33698 -> 127.0.0.1:9000  Seq: 3929446999  Ack: 1198069224
 ```
 
@@ -153,8 +153,8 @@ Os dois lados anunciaram 65495 (65536 - 40). Na `lo` o Scapy vê cada pacote dua
 Teste 2, servidor e sniffer no Linux (eth0, MTU 1280) e cliente no Windows, conectando no IP do WSL (172.20.146.107). É o mais parecido com duas máquinas diferentes:
 
 ```
-1/3 SYN      172.20.144.1:59284 -> 172.20.146.107:9000  Seq: 46213164    Ack: 0           MSS anunciado: 1460
-2/3 SYN-ACK  172.20.146.107:9000 -> 172.20.144.1:59284  Seq: 4114051007  Ack: 46213165    MSS anunciado: 1240
+1/3 SYN      172.20.144.1:59284 -> 172.20.146.107:9000  Seq: 46213164    Ack: 0         MSS: 1460
+2/3 SYN-ACK  172.20.146.107:9000 -> 172.20.144.1:59284  Seq: 4114051007  Ack: 46213165  MSS: 1240
 3/3 ACK      172.20.144.1:59284 -> 172.20.146.107:9000  Seq: 46213165    Ack: 4114051008
 
 MSS do cliente: 1460 | MSS do servidor: 1240
