@@ -1,0 +1,18 @@
+===== scanner_monothread.py
+Hosts ativos em 192.168.0.0/24: 2
+  192.168.0.1 -> 80 (HTTP)
+  192.168.0.15 -> nenhuma das portas verificadas
+Tempo total: 260.68 s
+
+===== scanner_multithread.py
+Hosts ativos em 192.168.0.0/24: 2
+  192.168.0.1 -> 80 (HTTP)
+  192.168.0.15 -> nenhuma das portas verificadas
+Tempo total: 4.54 s
+
+===== scanner_multiprocessos.py
+Hosts ativos em 192.168.0.0/24: 2
+  192.168.0.1 -> 80 (HTTP)
+  192.168.0.15 -> nenhuma das portas verificadas
+Tempo total: 5.44 s
+
