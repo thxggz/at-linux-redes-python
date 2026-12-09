@@ -1,0 +1,18 @@
+Capturando na interface 'lo' (porta 9000) por até 30 segundos...
+1/3 SYN      (cliente pede a conexão)
+    127.0.0.1:33698 -> 127.0.0.1:9000
+    Flags: S | Seq: 3929446998 | Ack: 0 | Janela: 65495
+    MSS anunciado: 65495 bytes
+    Opções TCP: [('MSS', 65495), ('SAckOK', b''), ('Timestamp', (2390782619, 0)), ('NOP', None), ('WScale', 7)]
+2/3 SYN-ACK  (servidor aceita)
+    127.0.0.1:9000 -> 127.0.0.1:33698
+    Flags: SA | Seq: 1198069223 | Ack: 3929446999 | Janela: 65483
+    MSS anunciado: 65495 bytes
+    Opções TCP: [('MSS', 65495), ('SAckOK', b''), ('Timestamp', (2390782619, 2390782619)), ('NOP', None), ('WScale', 7)]
+3/3 ACK      (cliente confirma, conexão estabelecida)
+    127.0.0.1:33698 -> 127.0.0.1:9000
+    Flags: A | Seq: 3929446999 | Ack: 1198069224 | Janela: 512
+    Opções TCP: [('NOP', None), ('NOP', None), ('Timestamp', (2390782619, 2390782619))]
+
+MSS do cliente: 65495 | MSS do servidor: 65495
+MSS usado na troca de dados: 65495 bytes

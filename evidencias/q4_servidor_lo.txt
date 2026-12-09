@@ -1,0 +1,4 @@
+Servidor aguardando em 0.0.0.0:9000...
+Conectado com ('127.0.0.1', 33698)
+MSS da conexão (TCP_MAXSEG): 32768 bytes
+Mensagem recebida: Ola servidor!

@@ -1,0 +1,18 @@
+Capturando na interface 'eth0' (porta 9000) por até 30 segundos...
+1/3 SYN      (cliente pede a conexão)
+    172.20.144.1:59284 -> 172.20.146.107:9000
+    Flags: S | Seq: 46213164 | Ack: 0 | Janela: 65535
+    MSS anunciado: 1460 bytes
+    Opções TCP: [('MSS', 1460), ('NOP', None), ('WScale', 8), ('NOP', None), ('NOP', None), ('SAckOK', b'')]
+2/3 SYN-ACK  (servidor aceita)
+    172.20.146.107:9000 -> 172.20.144.1:59284
+    Flags: SA | Seq: 4114051007 | Ack: 46213165 | Janela: 64480
+    MSS anunciado: 1240 bytes
+    Opções TCP: [('MSS', 1240), ('NOP', None), ('NOP', None), ('SAckOK', b''), ('NOP', None), ('WScale', 7)]
+3/3 ACK      (cliente confirma, conexão estabelecida)
+    172.20.144.1:59284 -> 172.20.146.107:9000
+    Flags: A | Seq: 46213165 | Ack: 4114051008 | Janela: 255
+    Opções TCP: []
+
+MSS do cliente: 1460 | MSS do servidor: 1240
+MSS usado na troca de dados: 1240 bytes
