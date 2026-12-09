@@ -1,0 +1,11 @@
+Servidor aguardando em 127.0.0.1:9600...
+Conectado com ('127.0.0.1', 33744)
+Requisição de ('127.0.0.1', 33744): {'opcao': '1'}
+Requisição de ('127.0.0.1', 33744): {'opcao': '2'}
+Requisição de ('127.0.0.1', 33744): {'opcao': '3'}
+Requisição de ('127.0.0.1', 33744): {'opcao': '4'}
+Requisição de ('127.0.0.1', 33744): {'opcao': '5'}
+Requisição de ('127.0.0.1', 33744): {'opcao': '6'}
+Requisição de ('127.0.0.1', 33744): {'opcao': '7'}
+Requisição de ('127.0.0.1', 33744): {'opcao': '9'}
+Cliente ('127.0.0.1', 33744) desconectou
