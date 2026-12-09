@@ -1,0 +1,11 @@
+# ambiente virtual (criar com: python3 -m venv venv)
+venv/
+__pycache__/
+
+# chave privada e certificado do HTTPS (gerar com gerar_certificado.sh)
+q2_http_ssl/key.pem
+q2_http_ssl/cert.pem
+
+# material de estudo
+_aulas/
+_estudo/

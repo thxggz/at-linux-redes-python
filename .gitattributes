@@ -1,0 +1,2 @@
+# mantém as quebras de linha do Linux (os .sh não rodam com CRLF)
+* text=auto eol=lf
