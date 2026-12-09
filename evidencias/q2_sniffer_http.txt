@@ -1,0 +1,9 @@
+Capturando na interface 'eth0' (porta 8080) por 20 segundos...
+[172.20.144.1:63787 -> 172.20.146.107:8080] 59 bytes
+    GET / HTTP/1.1..Host: 172.20.146.107..Connection: close....
+[172.20.146.107:8080 -> 172.20.144.1:63787] 133 bytes
+    HTTP/1.0 200 OK..Server: BaseHTTP/0.6 Python/3.14.4..Date: Wed, 09 Dec 2026 00:12:19 GMT..Content-Type: text/plain; charset=utf-8....
+[172.20.146.107:8080 -> 172.20.144.1:63787] 39 bytes
+    Olá turma, conexão HTTP estabelecida!
+    >>> A mensagem do servidor aparece em texto puro!
+Captura finalizada
